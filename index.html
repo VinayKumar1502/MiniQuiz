@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="quiz-panel" id="quizAppContainer">
+    <h1>
+        📋 Pop quiz
+        <span id="categoryTag">general</span>
+    </h1>
+
+   
+    <div class="progress-indicator" id="progressArea">
+        <span class="progress-text" id="questionCounter">question 1 / 5</span>
+        <span class="score-badge" id="scoreDisplay">⭐ 0</span>
+    </div>
+
+    <div id="activeQuizSection">
+        <div class="question-box">
+            <div class="question-text" id="questionText">Loading question...</div>
+            <div class="options-grid" id="optionsContainer"></div>
+        </div>
+        <div class="next-btn-wrapper">
+            <button class="next-btn" id="nextButton">➡️ Next</button>
+        </div>
+    </div>
+
+    <!-- final result screen (hidden by default) -->
+    <div id="finalScreen" class="final-screen hidden">
+        <div class="final-heading">🎯 finished</div>
+        <div class="final-score" id="finalScoreValue">0 / 0</div>
+        <div class="final-message" id="finalMessage">great effort!</div>
+        <button class="restart-btn" id="restartButton">↻  start over</button>
+    </div>
+    <hr>
+    <div class="footer-note">one question at a time · next reveals score</div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
